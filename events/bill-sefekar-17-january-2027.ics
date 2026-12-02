@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bill Sefekar//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:jan17-2027@billsefekar
+DTSTAMP:20261202T120000Z
+DTSTART;TZID=America/New_York:20270117T170000
+DTEND;TZID=America/New_York:20270117T193000
+SUMMARY:Bill Sefekar live: a tribute to John Denver
+LOCATION:The Wild Rover Brewing Company\, 13921 Lynmar Blvd\, Tampa\, FL 33626
+DESCRIPTION:Angels of Chaos\, David Kalin and Bill Sefekar\, with special guest Michael Chernoff. Two sets and nineteen songs. Admission at the door is ten dollars\, and tickets are also available on Eventbrite.
+URL:https://top-dynamos.github.io/william-sefekar/events.html
+END:VEVENT
+END:VCALENDAR
