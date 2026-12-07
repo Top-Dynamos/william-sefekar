@@ -21,7 +21,9 @@ or a link to a page that does not exist.
 | Phone, email, channel links | `data/site.json` |
 | The January 2027 show, or the next one | `EVENT_SCHEMA` and `event_block()` in `build.py`, and `ics()` for the add to calendar file |
 | The Eventbrite link | `EVENTBRITE` at the top of the event section in `build.py`. It currently points at the Wild Rover organiser page because the listing for this date was not published yet |
-| A page's words | the matching function in `build.py`: `home`, `about`, `teaching`, `books`, `music`, `moments`, `recognition`, `community`, `events`, `videos`, `contact` |
+| A page's words | the matching function in `build.py`: `home`, `about`, `teaching`, `books`, `music`, `speaking`, `moments`, `recognition`, `community`, `events`, `videos`, `contact` |
+| The persistence philosophy, shown on four pages | `philosophy()` and `COOLIDGE` in `build.py`. Change it once and every page updates |
+| What he offers for booking | the `SERVICES` list in `build.py` |
 | Colours, type, spacing | `assets/site.css` |
 | Navigation | the `NAV` list at the top of `build.py` |
 
@@ -37,6 +39,12 @@ These places are built and marked in the page, so the material drops in without 
 - The title, cover and date of the book in progress, on `books.html`.
 - The exact detail of his father's part in founding the East Lake Community Library,
   on `community.html`.
+- Confirmation that the wallet keepsake is on page thirty of American Dreamer, and the
+  name he gives the keepsake itself, on `about.html` and `books.html`.
+- The direct Eventbrite listing for 17 January 2027, on `events.html`.
+- Whether he holds a Bachelor of Arts from the University of Maryland. One published
+  profile says 1969, another says he took coursework only, so the site names only the
+  1975 master's, on `about.html`.
 
 ## Rules that do not bend
 
