@@ -267,3 +267,29 @@ footer a:hover{color:#fff}
   .vcard h3 a{display:block;padding:5px 0}
   .keeplinks a{padding:22px}
 }
+
+
+/* Cinematic bands: a real photograph of Bill behind the words. */
+.cine{position:relative;padding:118px 0;background-position:center;background-size:cover}
+.cine:before{content:"";position:absolute;inset:0;
+  background:linear-gradient(90deg,rgba(10,11,10,.90) 0%,rgba(10,11,10,.76) 42%,rgba(10,11,10,.28) 72%,rgba(10,11,10,.12) 100%)}
+.cine.rev:before{background:linear-gradient(270deg,rgba(10,11,10,.90) 0%,rgba(10,11,10,.76) 42%,rgba(10,11,10,.28) 72%,rgba(10,11,10,.12) 100%)}
+.cine .wrap{position:relative;z-index:2}
+.cine .inner{max-width:30rem}
+.cine.rev .inner{margin-left:auto;text-align:right}
+.cine .eyebrow{color:#C9A878}
+.cine h2{color:#FBF8F1;font-size:clamp(1.7rem,3.8vw,2.6rem);line-height:1.2}
+.cine p{color:#D5D0C4;font-size:1.05rem;line-height:1.74;margin:18px 0 0}
+.cine .btnrow{justify-content:inherit}
+.cine.rev .btnrow{justify-content:flex-end}
+@media (max-width:860px){
+  .cine{padding:300px 0 56px;background-position:50% 18%}
+  .cine:before{background:linear-gradient(180deg,rgba(10,11,10,.18) 0%,rgba(10,11,10,.55) 42%,rgba(10,11,10,.92) 72%,rgba(10,11,10,.96) 100%)}
+  .cine.rev:before{background:linear-gradient(180deg,rgba(10,11,10,.18) 0%,rgba(10,11,10,.55) 42%,rgba(10,11,10,.92) 72%,rgba(10,11,10,.96) 100%)}
+  .cine .inner,.cine.rev .inner{max-width:none;text-align:left;margin:0}
+  .cine.rev .btnrow{justify-content:flex-start}
+}
+.figure-cine{position:relative;border-radius:3px;overflow:hidden}
+.figure-cine img{width:100%;display:block}
+.figure-cine figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;color:#EDE7DA;font-size:.86rem;
+  background:linear-gradient(to top,rgba(10,11,10,.85),transparent)}
